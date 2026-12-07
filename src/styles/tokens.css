@@ -1,0 +1,81 @@
+:root {
+  /* Core Phase 1 Palette */
+  --cm-obsidian: #080911;
+  --cm-midnight: #17152B;
+  --cm-midnight-deep: #100E1D;
+  --cm-violet: #7857FF;
+  --cm-violet-soft: #B4A0FF;
+  --cm-ice: #85CAFF;
+  --cm-pearl: #E8E5F2;
+  --cm-muted: #9996AD;
+  --cm-subtle: #6E6A82;
+
+  /* Semantic Status Colors */
+  --cm-emerald: #6EE7B7;
+  --cm-amber: #F4CF85;
+  --cm-rose: #F3A0C0;
+  --cm-sky: #85CAFF;
+
+  /* Active Module Accent (overridden dynamically per route/module) */
+  --accent: #B4A0FF;
+
+  /* Typography */
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --text-xs: 0.6875rem;   /* 11px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.875rem;   /* 30px */
+  --text-3xl: clamp(2rem, 3.6vw, 3.25rem);
+
+  /* Spacing & Layout */
+  --edge: clamp(20px, 4.4vw, 80px);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Border Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  /* Liquid-Glass Opacities & Reflections */
+  --glass-bg: rgba(23, 21, 43, 0.56);
+  --glass-bg-elevated: rgba(27, 24, 50, 0.72);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.032);
+  --glass-bg-hover: rgba(255, 255, 255, 0.065);
+  --glass-border: rgba(232, 229, 242, 0.11);
+  --glass-border-strong: rgba(232, 229, 242, 0.22);
+  --glass-reflection: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 38%, rgba(255, 255, 255, 0) 65%);
+  --glass-blur: blur(22px) saturate(135%);
+
+  /* Shadows */
+  --shadow-glass: 0 18px 48px rgba(3, 4, 12, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --shadow-elevated: 0 28px 72px rgba(2, 3, 10, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --shadow-focus: 0 0 0 2px #080911, 0 0 0 4px #BDAAFF;
+
+  /* Motion */
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 620ms;
+  --ease-spatial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tactile: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Z-index layers */
+  --z-scene: -1;
+  --z-shell: 20;
+  --z-header: 30;
+  --z-dropdown: 45;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 95;
+}

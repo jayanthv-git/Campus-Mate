@@ -1,0 +1,14 @@
+# Asset provenance
+
+- **Hand:** `public/models/hand-right.glb`, downloaded from https://cdn.jsdelivr.net/npm/@webxr-input-profiles/assets@1.0.18/dist/profiles/generic-hand/right.glb . Copyright 2019 Amazon.com, Inc. or its affiliates. MIT license retained in `public/models/LICENSE.txt`. Source: https://github.com/immersive-web/webxr-input-profiles/tree/main/packages/assets . Runtime modifications: finger hierarchy and pointing pose, smooth wrist extension, pearl material. No assets from the reference website were copied.
+- **Manrope:** local @fontsource/manrope Latin WOFF2 fonts, SIL Open Font License 1.1. Package source: https://github.com/sharanda/manrope . License distributed with the package.
+- **Lucide:** icons via lucide-react, ISC License. https://lucide.dev/license . Rendered into local card textures at runtime and used in the UI.
+- **Original work:** orbital placement, glass materials, shader glow, generated light environment, layout and animation code. No stock photography, proprietary source, remote HDR maps or hotlinked assets.
+
+Reference observation: https://digit.lumette.ai . Inspection showed an oblique glass orbit against near-black navy and a warm fingertip glow. Full hand/hero loading did not complete during the single inspection; no recording or concept image was available. This implementation does not claim verified visual parity.
+
+## Cinematic graphics overhaul (2026-12-08)
+- **Anatomical hand:** `public/models/hand-anatomical.glb` (506,696 bytes), https://www.innerscene.com/tools/library/3d-parts/posable-anatomical-right-hand-f6098b4f . Download: https://www.innerscene.com/api/library/posable-anatomical-right-hand-f6098b4f/download . Source declares CC0 public domain, derived from MakeHuman/MPFB CC0 body and rig. Sixteen named bones; no animation or skin texture images embedded. Local modifications: finger pose, smooth wrist extension, procedural albedo/roughness/bump and wrapped-light approximation. The prior MIT hand is retained as an alternative. These materials are not photographic skin scans.
+- **Studio HDRI:** `public/textures/studio-small-09.hdr` (1K / 1,615,248 bytes), Studio Small 09 by Sergej Majboroda / Poly Haven, CC0. https://polyhaven.com/a/studio_small_09 . Download: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr . Cached local environment only; not a visible background photograph.
+- **Dimensional icons:** original tube geometry generated from the existing ISC-licensed Lucide paths; no third-party commercial icon pack.
+- **Original shaders/geometry:** noise atmosphere, light-scattering approximation, skin microtexture, ribbon surfaces, orbital traces and contextual graphics. Rays are an efficient local scattering approximation, not physically simulated volumetrics. No image is used to fake the interactive scene.
