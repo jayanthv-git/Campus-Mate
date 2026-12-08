@@ -4,3 +4,5 @@ dist/
 .taste-skill/
 shots/
 .DS_Store
+.vercel
+.env*
