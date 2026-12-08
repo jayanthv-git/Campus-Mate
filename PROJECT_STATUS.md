@@ -79,4 +79,7 @@
 - C: procedural layered haze, fingertip rays/point light, iridescent edge ribbons, thin orbital trails and eleven contextual effect variants. Lower quality simplifies effects.
 - D: independent float phases and rotations, damped spring positions, finger micro-articulation, cursor wrist response, selection lighting pulse, preserved module-view transitions.
 - Only the written brief was attached. No concept image/current screenshot/reference recording was available to compare. New hand has no photographic skin textures; generated detail is an approximation, not a photoreal scan.
-- Final visual, performance and regression verification pending.
+- E: inspected production rendering at 1440×900, 1920×1080, a laptop viewport and 390×844; mobile had no horizontal overflow. Arrow-key orbit and a full module route/return were exercised. Browser sample measured 60 FPS at 1440×900 on the test machine; this is not a device-wide performance guarantee. High and Low graphics modes were exercised; a Low-mode null-ref error found in testing was fixed.
+- Final local checks: `npm test` passed 4/4 and `npm run build` passed. The Three engine bundle is 1.29 MB raw / 368 KB gzip; Vite reports a chunk-size warning.
+- GitHub Pages deployment workflow: `.github/workflows/deploy-pages.yml` builds the app with `/Campus-Mate/` base and publishes `dist/`; `src/app/App.tsx` applies that base to React Router. `404.html` mirrors the entrypoint so deep routes render on refresh, although GitHub Pages returns HTTP 404 for those direct requests.
+- Remaining visual limits: no supplied concept or reference recording was available for parity assessment; hand texture detail is procedural rather than photographic; lighting rays approximate volumetrics.

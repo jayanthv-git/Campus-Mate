@@ -29,11 +29,11 @@ npm run preview
 
 `src/app/App.tsx` owns the persistent scene, route synchronization and error boundary. Routes change the UI and scene targets without remounting Canvas.
 
-`src/config/modules.ts` is the single source of module IDs, titles, paths, icons, descriptions, colors and features. `src/config/scene.ts` centralizes hand, motion and quality settings.
+`src/config/modules.ts` is the single source of module IDs, titles, paths, icons, descriptions, colors and features. `src/config/scene.ts` and `src/config/graphics.ts` centralize motion, hand asset, lighting and quality settings.
 
 `src/stores/navigationStore.ts` owns discrete navigation state. GSAP interpolates the mutable orbital angle; render-loop transforms use delta-time damping without per-frame React updates. Inputs share this controller and its transition lock. Preview routes are `/modules/<slug>`.
 
-`src/components/three` separates the rigged hand, reusable glass card, world and optional post-processing. The hand is a local 94 KB rigged mesh. Its flat WebXR skeleton is converted into finger chains and posed; the original wrist mesh is extended continuously into a stylized forearm. Replace `handConfig.path` and adapt the bone map if a new asset uses different joint names.
+`src/components/three` separates the rigged hand, reusable glass card, world and optional post-processing. The current CC0 anatomical hand is in `public/models/hand-anatomical.glb`; its generated skin maps and connected forearm are artistic approximations. Replace `graphics.hand.path` and adapt the bone map for a different rig. Asset provenance is in `ASSET_LICENSES.md`.
 
 The generated studio environment is captured once. Shared card geometry and distant-card material reduce allocation; only the selected card uses transmission. DPR is capped by quality and lowers after a measured slow interval. Rendering pauses when the document is hidden. Fonts, icons, environment and model require no third-party runtime requests.
 
@@ -42,3 +42,5 @@ The generated studio environment is captured once. Shared card geometry and dist
 Every destination is explicitly a **module preview**. There is no backend, login, database, real queue, marketplace, AI API or persistence of student data. Future functional modules should replace preview content while preserving the scene and navigation store.
 
 Deploy `dist/` to a static host with SPA rewrites to `index.html` for deep links. See `PROJECT_STATUS.md` for verification and remaining limitations; `ASSET_LICENSES.md` for provenance.
+
+GitHub Pages deployment runs from `.github/workflows/deploy-pages.yml` on pushes to `main`. It builds with `/Campus-Mate/` as the asset and router base and publishes to `https://jayanthv-git.github.io/Campus-Mate/`. The workflow copies `index.html` to `404.html` to make direct module URLs render, with the GitHub Pages HTTP 404 status caveat documented in `PROJECT_STATUS.md`.

@@ -273,7 +273,7 @@ function Experience() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Experience />
     </BrowserRouter>
   );
