@@ -1,9 +1,10 @@
 import { Vector3 } from 'three';
 /** Art direction lives separately from functional module metadata and navigation. */
+const assetBase = import.meta.env?.BASE_URL ?? '/';
 export const graphics = {
   time:0, pulse:0, fingertip:new Vector3(0,-.8,1.5),
-  environment:`${import.meta.env.BASE_URL}textures/studio-small-09.hdr`,
-  hand:{path:`${import.meta.env.BASE_URL}models/hand-anatomical.glb`,scale:18.5,root:'hand_r',tip:'index_03_r',tipOffset:[0,.022,0] as [number,number,number]},
+  environment:`${assetBase}textures/studio-small-09.hdr`,
+  hand:{path:`${assetBase}models/hand-anatomical.glb`,scale:18.5,root:'hand_r',tip:'index_03_r',tipOffset:[0,.022,0] as [number,number,number]},
   palette:{background:'#05060c',warm:'#ffdbc0',rim:'#89cfff',teal:'#36dcc6'},
 };
 export function orbitalTarget(index:number,count:number,angle:number,time:number){
