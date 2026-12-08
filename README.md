@@ -43,4 +43,4 @@ Every destination is explicitly a **module preview**. There is no backend, login
 
 Deploy `dist/` to a static host with SPA rewrites to `index.html` for deep links. See `PROJECT_STATUS.md` for verification and remaining limitations; `ASSET_LICENSES.md` for provenance.
 
-GitHub Pages deployment runs from `.github/workflows/deploy-pages.yml` on pushes to `main`. It builds with `/Campus-Mate/` as the asset and router base and publishes to `https://jayanthv-git.github.io/Campus-Mate/`. The workflow copies `index.html` to `404.html` to make direct module URLs render, with the GitHub Pages HTTP 404 status caveat documented in `PROJECT_STATUS.md`.
+GitHub Pages deployment runs from `.github/workflows/deploy-pages.yml` on pushes to `main`. It builds with `/Campus-Mate/` as the asset and router base and publishes to `https://jayanthv-git.github.io/Campus-Mate/`. Vercel uses its root asset base and `vercel.json` rewrites module routes to the SPA entrypoint. Deploy the project with `npx vercel --prod` after linking the repository directory once.
