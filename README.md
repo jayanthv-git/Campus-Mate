@@ -43,4 +43,6 @@ Every destination is explicitly a **module preview**. There is no backend, login
 
 Deploy `dist/` to a static host with SPA rewrites to `index.html` for deep links. See `PROJECT_STATUS.md` for verification and remaining limitations; `ASSET_LICENSES.md` for provenance.
 
-GitHub Pages deployment runs from `.github/workflows/deploy-pages.yml` on pushes to `main`. It builds with `/Campus-Mate/` as the asset and router base and publishes to `https://jayanthv-git.github.io/Campus-Mate/`. Vercel uses its root asset base and `vercel.json` rewrites module routes to the SPA entrypoint. Deploy the project with `npx vercel --prod` after linking the repository directory once.
+Live on Vercel: https://campusmate-amber.vercel.app/. Vercel uses the root asset base and `vercel.json` rewrites module routes to the SPA entrypoint. To publish later changes, run `npx vercel --prod` from the linked project directory.
+
+GitHub Pages remains available at `https://jayanthv-git.github.io/Campus-Mate/`; its workflow runs from `.github/workflows/deploy-pages.yml` on pushes to `main`, using `/Campus-Mate/` as the asset and router base.

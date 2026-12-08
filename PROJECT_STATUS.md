@@ -83,3 +83,8 @@
 - Final local checks: `npm test` passed 4/4 and `npm run build` passed. The Three engine bundle is 1.29 MB raw / 368 KB gzip; Vite reports a chunk-size warning.
 - GitHub Pages deployment workflow: `.github/workflows/deploy-pages.yml` builds the app with `/Campus-Mate/` base and publishes `dist/`; `src/app/App.tsx` applies that base to React Router. `404.html` mirrors the entrypoint so deep routes render on refresh, although GitHub Pages returns HTTP 404 for those direct requests.
 - Remaining visual limits: no supplied concept or reference recording was available for parity assessment; hand texture detail is procedural rather than photographic; lighting rays approximate volumetrics.
+
+## Live deployment
+- Vercel production: https://campusmate-amber.vercel.app/ (`campusmate` project under `jayanthv-git`). Production alias is public; generated deployment URLs use Vercel authentication.
+- `vercel.json` sets Vite, `dist`, and SPA deep-link rewrites. Deploy future changes from the linked checkout with `npx vercel --prod`.
+- Production deployment `741KzQ5uqbwP68xLK6HJZ2HcKaBn` reached `READY`. The public homepage and `/modules/campus-exchange` returned HTTP 200; 3D model and HDR environment assets are included in the deployment.
